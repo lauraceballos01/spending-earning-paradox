@@ -1,1 +1,1 @@
-# spending-earning-paradox
+# Spending-earning-paradox
