@@ -1,7 +1,8 @@
 # Payday Splurge or Budget Purge? An Empirical Self-Study of the Spending-Earning Paradox
 
 **Author:** Laura Ceballos Maíllo  
-**Course:** Massive Data Mining — Pet Project (Universitat Pompeu Fabra)  
+**Course:** Massive Data Mining — Pet Project 
+**University:** Pompeu Fabra University 
 
 ---
 
@@ -44,14 +45,11 @@ All three time-series methods refute the hypothesis that receiving income drives
 ```text
 spending-earning-paradox/
 ├── data/
-│   └── transactions.csv          # Cleaned daily/transaction financial records (Sept–Nov 2026)
+│   └── income&expenses.xlsx      #data with the transactions
 ├── notebooks/
-│   └── spending_earning_analysis.ipynb  # Data preprocessing, statistical tests & figure generation
+│   └── analysis.ipynb            # Data preprocessing, statistical tests & figure generation
 ├── figures/
-│   ├── fig1_ma.png               # 7-day moving average & cumulative net cash flow
-│   ├── fig2_zscore.png           # Standardized daily Z-scores & TPR vs. FPR comparison
-│   └── fig3_lags.png             # Lagged Pearson correlation (r) & regression fit (R^2)
-├── paper/
-│   ├── main.tex                  # 3-page IEEE conference paper source
-│   └── main.pdf                  # Compiled IEEE report
+│   ├── fig1_ma.png               # 7-day moving average & cumulative net cash flow figure
+│   ├── fig2_zscore.png           # Standardized daily Z-scores & TPR vs. FPR comparison figure
+│   └── fig3_lags.png             # Lagged Pearson correlation (r) & regression fit (R^2) figure
 └── README.md
