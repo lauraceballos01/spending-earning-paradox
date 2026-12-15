@@ -1,7 +1,9 @@
 # Payday Splurge or Budget Purge? An Empirical Self-Study of the Spending-Earning Paradox
 
 **Author:** Laura Ceballos Maíllo  
+
 **Course:** Massive Data Mining — Pet Project 
+
 **University:** Pompeu Fabra University 
 
 ---
