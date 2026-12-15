@@ -48,8 +48,7 @@ All three time-series methods refute the hypothesis that receiving income drives
 spending-earning-paradox/
 ├── data/
 │   └── income&expenses.xlsx      #data with the transactions
-├── notebooks/
-│   └── analysis.ipynb            # Data preprocessing, statistical tests & figure generation
+├── analysis.ipynb            # Data preprocessing, statistical tests & figure generation
 ├── figures/
 │   ├── fig1_ma.png               # 7-day moving average & cumulative net cash flow figure
 │   ├── fig2_zscore.png           # Standardized daily Z-scores & TPR vs. FPR comparison figure
